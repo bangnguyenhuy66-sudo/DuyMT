@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bản đồ công trình của Mai Thế Duy</title>
+<meta name="description" content="Bản đồ 3D liên kết các công trình của Mai Thế Duy, Trường Đại học FPT: hình học fractal, dạy học toán, triết học toán học, tác tử AI, Research Capital và văn minh học.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M7 24 16 8l9 14' fill='none' stroke='%23142440' stroke-width='2.5'/><circle cx='7' cy='24' r='5' fill='%237a4fc4'/><circle cx='16' cy='8' r='5' fill='%230b8a8f'/><circle cx='25' cy='22' r='5' fill='%23d9531e'/></svg>">
+  <script type="module" crossorigin src="./assets/index-D2fEaD2h.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-picNUYX4.css">
+</head>
+<body>
+<div id="stage"><canvas id="gl" aria-label="Bản đồ 3D các công trình. Danh sách bên cạnh có cùng nội dung."></canvas><div id="labels" aria-hidden="true"></div><div id="tip" hidden></div></div>
+<aside id="panel">
+  <header>
+    <h1>Bản đồ công trình của Mai Thế Duy</h1>
+    <p id="summary"></p>
+  </header>
+  <div class="tabs" role="group" aria-label="Cách xem bản đồ">
+    <button data-mode="time" aria-pressed="true">Theo thời gian</button>
+    <button data-mode="net" aria-pressed="false">Theo trích dẫn</button>
+    <button data-mode="people" aria-pressed="false">Đồng tác giả</button>
+  </div>
+  <p id="hint"></p>
+  <input id="q" type="search" placeholder="Tìm tên bài, tác giả, tạp chí, năm" aria-label="Tìm kiếm">
+  <div id="topics" role="group" aria-label="Lọc theo chủ đề"></div>
+  <p id="count" aria-live="polite"></p>
+  <ol id="list"></ol>
+  <footer>Dữ liệu: OpenAlex theo <a id="orcid" target="_blank" rel="noopener">ORCID</a>, lấy ngày <span id="date"></span>. Chủ đề xếp theo tên bài. Gồm cả 5 công trình 2010–2023 chưa gắn ORCID.</footer>
+</aside>
+<section id="detail" hidden aria-label="Chi tiết"></section>
+<div id="bar">
+  <button id="play">Xem quá trình</button>
+  <input id="year" type="range" aria-label="Hiện công trình đến năm">
+  <output id="yout"></output>
+  <button id="home">Về toàn cảnh</button>
+</div>
+</body>
+</html>
