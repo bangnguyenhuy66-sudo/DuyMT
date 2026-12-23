@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
     plugins: [{
       name: 'research-map',
       configResolved(c) { out = c.build.outDir; },
-      transformIndexHtml: { order: 'pre', handler: (html) => html.replace(/\{\{(\w+)\}\}/g, (_, k) => {
+      transformIndexHtml: { order: 'pre', handler: (html) => html.replace(/<!--raw-->.*?<!--\/raw-->\n?/s, '').replace(/\{\{(\w+)\}\}/g, (_, k) => {
         const v = cfg[k] ?? STR[cfg.lang ?? 'vi'][k] ?? (k === 'note' ? '' : undefined);
         if (v === undefined) throw new Error(`Thiếu "${k}" trong config.json`);
         return esc(v);
