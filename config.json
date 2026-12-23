@@ -1,0 +1,262 @@
+{
+  "lang": "vi",
+  "owner": "Mai Thế Duy",
+  "orcid": "0009-0009-8735-6264",
+  "heading": "Bản đồ công trình của Mai Thế Duy",
+  "description": "Bản đồ 3D liên kết các công trình của Mai Thế Duy, Trường Đại học FPT: hình học fractal, dạy học toán, triết học toán học, tác tử AI, Research Capital và văn minh học.",
+  "note": "Gồm cả 5 công trình 2010–2023 chưa gắn ORCID.",
+  "topics": {
+    "fractal": {
+      "name": "Fractal và phép lát",
+      "color": "#7a4fc4",
+      "match": [
+        "fractal",
+        "attractor",
+        "self-similar",
+        "tiling",
+        "lát (đoạn|simplex)",
+        "CPC",
+        "contraction",
+        "co affine",
+        "barycentric",
+        "tập mở",
+        "finite type",
+        "kenyon",
+        "besicovitch"
+      ]
+    },
+    "bai": {
+      "name": "Bài giảng toán cao cấp",
+      "color": "#2563d9",
+      "match": [
+        "MAE101",
+        "ma trận",
+        "định thức",
+        "tuyến tính",
+        "không gian con",
+        "gauss",
+        "RREF",
+        "rank",
+        "vectơ",
+        "ker và",
+        "đạo hàm",
+        "tích phân",
+        "tiếp tuyến",
+        "vi phân",
+        "chẵn lẻ",
+        "related rates",
+        "hệ phương trình",
+        "MẶT PHẲNG VUÔNG GÓC — Diễn ca Văn"
+      ]
+    },
+    "dao": {
+      "name": "Triết học và lõi toán học",
+      "color": "#0b8a8f",
+      "match": [
+        "đạo toán",
+        "mathematical dao",
+        "mathpolis",
+        "riemann",
+        "mathematical visionary",
+        "mathematical discovery",
+        "độ sâu của toán",
+        "giải tích hàm",
+        "nghệ thuật đi lùi",
+        "chốt trước, chia sau: ",
+        "lưới ô vuông",
+        "142857",
+        "lõi toán học",
+        "lõi chứng minh",
+        "làm tròn số",
+        "ngũ hành",
+        "terence tao",
+        "telescoping",
+        "möbius",
+        "mặt cầu",
+        "trở về",
+        "định lý đào",
+        "lean:",
+        "khác bọt"
+      ]
+    },
+    "tho": {
+      "name": "Diễn ca và thơ hóa toán học",
+      "color": "#c2255c",
+      "match": [
+        "diễn ca",
+        "tân thanh",
+        "tân ca",
+        "thơ lục bát",
+        "thơ hóa",
+        "thành thơ",
+        "truyện thơ"
+      ]
+    },
+    "day": {
+      "name": "Phương pháp dạy và học thời AI",
+      "color": "#3d8b2f",
+      "match": [
+        "phương pháp [A-ZĐẦẪÉỐ–]{3}",
+        "structural anchoring",
+        "sư phạm",
+        "giáo trình",
+        "sách giáo khoa",
+        "thưởng thức",
+        "teacher",
+        "cultivator",
+        "nghề thầy",
+        "người thầy",
+        "lineage",
+        "giáo dục",
+        "dạy toán",
+        "giảng dạy",
+        "sinh viên phải học",
+        "cải cách chương trình",
+        "intuitivemath",
+        "tutor",
+        "5Q",
+        "khóa học",
+        "người đâu còn gì"
+      ]
+    },
+    "agent": {
+      "name": "Tác tử AI và phần mềm",
+      "color": "#c98a00",
+      "match": [
+        "agent",
+        "SBBS",
+        "ACI-OS",
+        "AOS",
+        "deploy",
+        "vite",
+        "web app",
+        "website",
+        "link app",
+        "living book",
+        "claude code",
+        "hacker",
+        "tác tử",
+        "bình dân học",
+        "MD, JSON",
+        "prompt"
+      ]
+    },
+    "luong": {
+      "name": "Lượng tử, thuật toán, máy tính",
+      "color": "#64748b",
+      "match": [
+        "lượng tử",
+        "GPU",
+        "VNP",
+        "thuật toán không phải",
+        "mật mã",
+        "điện tử"
+      ]
+    },
+    "rc": {
+      "name": "Research Capital và công bố khoa học",
+      "color": "#d9531e",
+      "match": [
+        "research capital",
+        "zenodo",
+        "công bố",
+        "học thuật",
+        "ranking",
+        "university",
+        "educhain",
+        "ICMJE",
+        "FPT HCM",
+        "trích dẫn",
+        "xuất bản khoa học",
+        "bản đồ công trình",
+        "DOI$"
+      ]
+    },
+    "vm": {
+      "name": "Văn minh, quốc gia và thể chế",
+      "color": "#8a4b20",
+      "match": [
+        "văn minh",
+        "civili",
+        "quốc gia",
+        "quyền lực",
+        "thể chế",
+        "nền văn",
+        "ACI",
+        "lịch sử",
+        "ngoại giao",
+        "hiệp ước",
+        "phật giáo",
+        "buddhism",
+        "siêu trí tuệ",
+        "bất lực",
+        "sự cố"
+      ]
+    }
+  },
+  "matchOrder": [
+    "tho",
+    "fractal",
+    "agent",
+    "rc",
+    "luong",
+    "vm",
+    "day",
+    "dao",
+    "bai"
+  ],
+  "assign": {
+    "W7222902136": "bai",
+    "W7222894810": "bai",
+    "W7222897034": "bai",
+    "W7222898731": "bai",
+    "W7223560891": "bai",
+    "W7225863039": "bai",
+    "W7225903624": "bai",
+    "W7250918292": "dao",
+    "W7239406424": "dao",
+    "W7250220761": "dao",
+    "W7250730323": "dao",
+    "W7225701950": "dao",
+    "W7222895826": "dao",
+    "W7225577930": "vm",
+    "W7240931590": "vm",
+    "W7222920565": "vm",
+    "W7225246583": "vm",
+    "W7225259583": "vm",
+    "W7225854659": "vm",
+    "W7236216203": "vm",
+    "W7238790815": "vm",
+    "W7225098313": "vm",
+    "W7226014150": "vm",
+    "W7225448626": "day",
+    "W7225451076": "day",
+    "W7225622423": "day",
+    "W7242193737": "day",
+    "W7225233525": "day",
+    "W7225582381": "day",
+    "W7242573344": "day",
+    "W7225251658": "agent",
+    "W7225309779": "agent",
+    "W7222896522": "agent",
+    "W7246295144": "agent",
+    "W7250743086": "agent",
+    "W7235561282": "agent"
+  },
+  "aliases": {
+    "Mai Thế Duy": [
+      "Duy Mai The",
+      "Mai The Duy",
+      "Mai The, Duy"
+    ],
+    "Nguyễn Việt Hưng": [
+      "Nguyen Viet Hung",
+      "Hung Nguyen Viet"
+    ],
+    "Vũ Thị Hồng Thanh": [
+      "Vu Thi Hong Thanh",
+      "Thanh Vu Thi Hong"
+    ]
+  },
+  "exclude": []
+}

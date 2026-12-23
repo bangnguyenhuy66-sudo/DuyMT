@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{heading}}</title>
+<meta name="description" content="{{description}}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M7 24 16 8l9 14' fill='none' stroke='%23142440' stroke-width='2.5'/><circle cx='7' cy='24' r='5' fill='%237a4fc4'/><circle cx='16' cy='8' r='5' fill='%230b8a8f'/><circle cx='25' cy='22' r='5' fill='%23d9531e'/></svg>">
+</head>
+<body>
+<div id="stage"><canvas id="gl" aria-label="{{canvas}}"></canvas><div id="labels" aria-hidden="true"></div><div id="tip" hidden></div></div>
+<aside id="panel">
+  <header>
+    <h1>{{heading}}</h1>
+    <p id="summary"></p>
+  </header>
+  <div class="tabs" role="group" aria-label="{{modes}}">
+    <button data-mode="time" aria-pressed="true">{{mTime}}</button>
+    <button data-mode="net" aria-pressed="false">{{mNet}}</button>
+    <button data-mode="people" aria-pressed="false">{{mPeople}}</button>
+  </div>
+  <p id="hint"></p>
+  <input id="q" type="search" placeholder="{{ph}}" aria-label="{{search}}">
+  <div id="topics" role="group" aria-label="{{filter}}"></div>
+  <p id="count" aria-live="polite"></p>
+  <ol id="list"></ol>
+  <footer>{{src}} <a id="orcid" target="_blank" rel="noopener">ORCID</a>{{src2}} <span id="date"></span>{{src3}} {{note}}</footer>
+</aside>
+<section id="detail" hidden aria-label="{{detail}}"></section>
+<div id="bar">
+  <button id="play">{{play}}</button>
+  <input id="year" type="range" aria-label="{{upto}}">
+  <output id="yout"></output>
+  <button id="home">{{home}}</button>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
